@@ -345,17 +345,17 @@
   };
   rime-cantonese = {
     pname = "rime-cantonese";
-    version = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+    version = "7c5d910dd6ddad7087075a088dd5e2aac4eac9e2";
     src = fetchgit {
       url = "https://github.com/rime/rime-cantonese.git";
-      rev = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+      rev = "7c5d910dd6ddad7087075a088dd5e2aac4eac9e2";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-jntwMVmWVzGCnqulf6414E8ERXr11bPqIgsfuKuiDh8=";
+      sha256 = "sha256-YNwdRu2Ur41x8XSv4EWG6+3R2lh3Z+y4NLq8HNUX3C0=";
     };
-    date = "2026-12-24";
+    date = "2026-12-25";
   };
   rime-double-pinyin = {
     pname = "rime-double-pinyin";
@@ -603,15 +603,15 @@
   };
   v86 = {
     pname = "v86";
-    version = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+    version = "77214eb3ef647e0558ad79258270e17490cd8c98";
     src = fetchgit {
       url = "https://github.com/copy/v86.git";
-      rev = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+      rev = "77214eb3ef647e0558ad79258270e17490cd8c98";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-h7rPsw6/iDEp6HlChSqoyQFBwcWN94h6fHe48KFVlTw=";
+      sha256 = "sha256-oGRvoJK5w+WvS8as9FCUb3/bMBbcywc1611CQJbowmw=";
     };
     date = "2026-12-25";
   };
