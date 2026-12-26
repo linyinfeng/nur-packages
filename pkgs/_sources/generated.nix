@@ -19,16 +19,16 @@
   };
   baibot = {
     pname = "baibot";
-    version = "v2026.12.21.0";
+    version = "v2026.12.26.0";
     src = fetchFromGitHub {
       owner = "etkecc";
       repo = "baibot";
-      rev = "v2026.12.21.0";
+      rev = "v2026.12.26.0";
       fetchSubmodules = false;
-      sha256 = "sha256-Qn8oJh8Btmk+/cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=";
+      sha256 = "sha256-5fRI/Us+nLRYUXro79jOOecy5A71YNJajs0FLiYj0Us=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-Qn8oJh8Btmk+_cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=/Cargo.lock";
+      lockFile = ./. + "/sha256-5fRI_Us+nLRYUXro79jOOecy5A71YNJajs0FLiYj0Us=/Cargo.lock";
       outputHashes = {
 
       };
@@ -345,17 +345,17 @@
   };
   rime-cantonese = {
     pname = "rime-cantonese";
-    version = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+    version = "f4fc87a8e7aff7450e4fe8edeef6cc03af1753db";
     src = fetchgit {
       url = "https://github.com/rime/rime-cantonese.git";
-      rev = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+      rev = "f4fc87a8e7aff7450e4fe8edeef6cc03af1753db";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-jntwMVmWVzGCnqulf6414E8ERXr11bPqIgsfuKuiDh8=";
+      sha256 = "sha256-lSsxyUa78yUanqUq6VI2VqV2kUj6PvBosM9EndEe5B0=";
     };
-    date = "2026-12-24";
+    date = "2026-12-25";
   };
   rime-double-pinyin = {
     pname = "rime-double-pinyin";
@@ -603,17 +603,17 @@
   };
   v86 = {
     pname = "v86";
-    version = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+    version = "3b34a0f18bc999e4e846fbc8786d0aa1e16adf02";
     src = fetchgit {
       url = "https://github.com/copy/v86.git";
-      rev = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+      rev = "3b34a0f18bc999e4e846fbc8786d0aa1e16adf02";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-h7rPsw6/iDEp6HlChSqoyQFBwcWN94h6fHe48KFVlTw=";
+      sha256 = "sha256-ioVx2gv/EwUytCFf73RK0zyK0P8hK7adJoArHAjEVIM=";
     };
-    date = "2026-12-25";
+    date = "2026-12-26";
   };
   vlmcsd = {
     pname = "vlmcsd";
