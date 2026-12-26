@@ -23,7 +23,7 @@
     "baibot": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-Qn8oJh8Btmk+_cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=/Cargo.lock",
+                "sha256-5fRI_Us+nLRYUXro79jOOecy5A71YNJajs0FLiYj0Us=/Cargo.lock",
                 {}
             ]
         },
@@ -39,12 +39,12 @@
             "name": null,
             "owner": "etkecc",
             "repo": "baibot",
-            "rev": "v2026.12.21.0",
-            "sha256": "sha256-Qn8oJh8Btmk+/cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=",
+            "rev": "v2026.12.26.0",
+            "sha256": "sha256-5fRI/Us+nLRYUXro79jOOecy5A71YNJajs0FLiYj0Us=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.12.21.0"
+        "version": "v2026.12.26.0"
     },
     "codestable": {
         "cargoLock": null,
@@ -537,7 +537,7 @@
     },
     "rime-cantonese": {
         "cargoLock": null,
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "extract": null,
         "name": "rime-cantonese",
         "passthru": null,
@@ -547,13 +547,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "1350a4fd94761bbb54df053da5c5c628c1d2ebf5",
-            "sha256": "sha256-jntwMVmWVzGCnqulf6414E8ERXr11bPqIgsfuKuiDh8=",
+            "rev": "f4fc87a8e7aff7450e4fe8edeef6cc03af1753db",
+            "sha256": "sha256-lSsxyUa78yUanqUq6VI2VqV2kUj6PvBosM9EndEe5B0=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/rime/rime-cantonese.git"
         },
-        "version": "1350a4fd94761bbb54df053da5c5c628c1d2ebf5"
+        "version": "f4fc87a8e7aff7450e4fe8edeef6cc03af1753db"
     },
     "rime-double-pinyin": {
         "cargoLock": null,
@@ -909,7 +909,7 @@
     },
     "v86": {
         "cargoLock": null,
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "extract": null,
         "name": "v86",
         "passthru": null,
@@ -919,13 +919,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "012aa3fb43573677d11b8a02fa5c6087bf15a5e2",
-            "sha256": "sha256-h7rPsw6/iDEp6HlChSqoyQFBwcWN94h6fHe48KFVlTw=",
+            "rev": "3b34a0f18bc999e4e846fbc8786d0aa1e16adf02",
+            "sha256": "sha256-ioVx2gv/EwUytCFf73RK0zyK0P8hK7adJoArHAjEVIM=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/copy/v86.git"
         },
-        "version": "012aa3fb43573677d11b8a02fa5c6087bf15a5e2"
+        "version": "3b34a0f18bc999e4e846fbc8786d0aa1e16adf02"
     },
     "vlmcsd": {
         "cargoLock": null,
