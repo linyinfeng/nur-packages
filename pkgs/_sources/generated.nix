@@ -19,16 +19,16 @@
   };
   baibot = {
     pname = "baibot";
-    version = "v2026.12.21.0";
+    version = "v2027.01.01.0";
     src = fetchFromGitHub {
       owner = "etkecc";
       repo = "baibot";
-      rev = "v2026.12.21.0";
+      rev = "v2027.01.01.0";
       fetchSubmodules = false;
-      sha256 = "sha256-Qn8oJh8Btmk+/cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=";
+      sha256 = "sha256-xvduNmA8VyZRyqhHhfX0vNFKKRN+VpJM34AQBqpxJ/o=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-Qn8oJh8Btmk+_cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=/Cargo.lock";
+      lockFile = ./. + "/sha256-xvduNmA8VyZRyqhHhfX0vNFKKRN+VpJM34AQBqpxJ_o=/Cargo.lock";
       outputHashes = {
 
       };
@@ -50,13 +50,13 @@
   };
   cowrie = {
     pname = "cowrie";
-    version = "v3.1.13";
+    version = "v3.1.14";
     src = fetchFromGitHub {
       owner = "cowrie";
       repo = "cowrie";
-      rev = "v3.1.13";
+      rev = "v3.1.14";
       fetchSubmodules = false;
-      sha256 = "sha256-9l5yDzVuyxdcKUMaXDnO0qHNpd6WPsZv4g91m59gLjI=";
+      sha256 = "sha256-XDv4QNsOzuSOc4UX1QtDJ5HSgjdYP2FJLHdldGtYua0=";
     };
   };
   dot-tar = {
@@ -106,17 +106,17 @@
   };
   libva-v4l2 = {
     pname = "libva-v4l2";
-    version = "74b336a42f1771de49d40fe0daddf0b9b7b6ca40";
+    version = "ffa30a3e3da7e7f2d42afa14ccf7169699337dd3";
     src = fetchgit {
       url = "https://github.com/mxsrc/libva-v4l2.git";
-      rev = "74b336a42f1771de49d40fe0daddf0b9b7b6ca40";
+      rev = "ffa30a3e3da7e7f2d42afa14ccf7169699337dd3";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Et/K0mxZzCgD1IRz8I5cX8acxySOBklhQXd2uKiCxZc=";
+      sha256 = "sha256-S++ATC6bE5HE/3lsRmHkexg0F2jVuliyuPEeAa4PZrs=";
     };
-    date = "2026-08-10";
+    date = "2027-01-01";
   };
   linux-intel-lts = {
     pname = "linux-intel-lts";
@@ -227,16 +227,16 @@
   };
   niri-taskbar = {
     pname = "niri-taskbar";
-    version = "v0.5.0+niri.26.04";
+    version = "v0.6.0+niri.26.12";
     src = fetchFromGitHub {
       owner = "LawnGnome";
       repo = "niri-taskbar";
-      rev = "v0.5.0+niri.26.04";
+      rev = "v0.6.0+niri.26.12";
       fetchSubmodules = false;
-      sha256 = "sha256-IhSL85xYsg/+FcgrRA9Rj2o5l4wndwkScWGx7k33H0E=";
+      sha256 = "sha256-f/4GjY9gFf5PFxGyqG4d4ryhueF9Ru2/ahQjORAk9PI=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-IhSL85xYsg_+FcgrRA9Rj2o5l4wndwkScWGx7k33H0E=/Cargo.lock";
+      lockFile = ./. + "/sha256-f_4GjY9gFf5PFxGyqG4d4ryhueF9Ru2_ahQjORAk9PI=/Cargo.lock";
       outputHashes = {
 
       };
@@ -345,17 +345,17 @@
   };
   rime-cantonese = {
     pname = "rime-cantonese";
-    version = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+    version = "7c38d08310ffafe8d408942cc3d1bd6719e7a9d1";
     src = fetchgit {
       url = "https://github.com/rime/rime-cantonese.git";
-      rev = "1350a4fd94761bbb54df053da5c5c628c1d2ebf5";
+      rev = "7c38d08310ffafe8d408942cc3d1bd6719e7a9d1";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-jntwMVmWVzGCnqulf6414E8ERXr11bPqIgsfuKuiDh8=";
+      sha256 = "sha256-A8FY9AKMjfZTivr72e+/YwQoyze3ORuH5Hjyo/mjpw0=";
     };
-    date = "2026-12-24";
+    date = "2026-12-27";
   };
   rime-double-pinyin = {
     pname = "rime-double-pinyin";
@@ -373,17 +373,17 @@
   };
   rime-emoji = {
     pname = "rime-emoji";
-    version = "afd6d297cd2c75feb5c389d79ea9768a2b22295b";
+    version = "d28d43d5d3b9453de825836be2e050016c43f511";
     src = fetchgit {
       url = "https://github.com/rime/rime-emoji.git";
-      rev = "afd6d297cd2c75feb5c389d79ea9768a2b22295b";
+      rev = "d28d43d5d3b9453de825836be2e050016c43f511";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-/ke96ClHLcEg8O1Lu8d25f69X1OOHwCbXaGlnkstR2A=";
+      sha256 = "sha256-I+0uEsstdYRZ3Ip0QHUw2kYS/molXVvYw5UTHslnavo=";
     };
-    date = "2026-12-16";
+    date = "2026-12-28";
   };
   rime-essay = {
     pname = "rime-essay";
@@ -603,17 +603,17 @@
   };
   v86 = {
     pname = "v86";
-    version = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+    version = "e1cf811069241bc59acbefbe6888cb8e72b89992";
     src = fetchgit {
       url = "https://github.com/copy/v86.git";
-      rev = "012aa3fb43573677d11b8a02fa5c6087bf15a5e2";
+      rev = "e1cf811069241bc59acbefbe6888cb8e72b89992";
       fetchSubmodules = true;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-h7rPsw6/iDEp6HlChSqoyQFBwcWN94h6fHe48KFVlTw=";
+      sha256 = "sha256-lEOD82LxpvJGw002+/2WYkY1VpQ11UDzubUldg1F+Q0=";
     };
-    date = "2026-12-25";
+    date = "2027-01-01";
   };
   vlmcsd = {
     pname = "vlmcsd";

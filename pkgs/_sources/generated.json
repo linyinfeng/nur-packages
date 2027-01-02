@@ -23,7 +23,7 @@
     "baibot": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-Qn8oJh8Btmk+_cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=/Cargo.lock",
+                "sha256-xvduNmA8VyZRyqhHhfX0vNFKKRN+VpJM34AQBqpxJ_o=/Cargo.lock",
                 {}
             ]
         },
@@ -39,12 +39,12 @@
             "name": null,
             "owner": "etkecc",
             "repo": "baibot",
-            "rev": "v2026.12.21.0",
-            "sha256": "sha256-Qn8oJh8Btmk+/cSCJrC2dooF6QCzv+wc+TNWQGSSqxE=",
+            "rev": "v2027.01.01.0",
+            "sha256": "sha256-xvduNmA8VyZRyqhHhfX0vNFKKRN+VpJM34AQBqpxJ/o=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2026.12.21.0"
+        "version": "v2027.01.01.0"
     },
     "codestable": {
         "cargoLock": null,
@@ -80,12 +80,12 @@
             "name": null,
             "owner": "cowrie",
             "repo": "cowrie",
-            "rev": "v3.1.13",
-            "sha256": "sha256-9l5yDzVuyxdcKUMaXDnO0qHNpd6WPsZv4g91m59gLjI=",
+            "rev": "v3.1.14",
+            "sha256": "sha256-XDv4QNsOzuSOc4UX1QtDJ5HSgjdYP2FJLHdldGtYua0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.1.13"
+        "version": "v3.1.14"
     },
     "dot-tar": {
         "cargoLock": {
@@ -155,7 +155,7 @@
     },
     "libva-v4l2": {
         "cargoLock": null,
-        "date": "2026-08-10",
+        "date": "2027-01-01",
         "extract": null,
         "name": "libva-v4l2",
         "passthru": null,
@@ -165,13 +165,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "74b336a42f1771de49d40fe0daddf0b9b7b6ca40",
-            "sha256": "sha256-Et/K0mxZzCgD1IRz8I5cX8acxySOBklhQXd2uKiCxZc=",
+            "rev": "ffa30a3e3da7e7f2d42afa14ccf7169699337dd3",
+            "sha256": "sha256-S++ATC6bE5HE/3lsRmHkexg0F2jVuliyuPEeAa4PZrs=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/mxsrc/libva-v4l2.git"
         },
-        "version": "74b336a42f1771de49d40fe0daddf0b9b7b6ca40"
+        "version": "ffa30a3e3da7e7f2d42afa14ccf7169699337dd3"
     },
     "linux-intel-lts": {
         "cargoLock": null,
@@ -366,7 +366,7 @@
     "niri-taskbar": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-IhSL85xYsg_+FcgrRA9Rj2o5l4wndwkScWGx7k33H0E=/Cargo.lock",
+                "sha256-f_4GjY9gFf5PFxGyqG4d4ryhueF9Ru2_ahQjORAk9PI=/Cargo.lock",
                 {}
             ]
         },
@@ -382,12 +382,12 @@
             "name": null,
             "owner": "LawnGnome",
             "repo": "niri-taskbar",
-            "rev": "v0.5.0+niri.26.04",
-            "sha256": "sha256-IhSL85xYsg/+FcgrRA9Rj2o5l4wndwkScWGx7k33H0E=",
+            "rev": "v0.6.0+niri.26.12",
+            "sha256": "sha256-f/4GjY9gFf5PFxGyqG4d4ryhueF9Ru2/ahQjORAk9PI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.5.0+niri.26.04"
+        "version": "v0.6.0+niri.26.12"
     },
     "otf2psf": {
         "cargoLock": {
@@ -537,7 +537,7 @@
     },
     "rime-cantonese": {
         "cargoLock": null,
-        "date": "2026-12-24",
+        "date": "2026-12-27",
         "extract": null,
         "name": "rime-cantonese",
         "passthru": null,
@@ -547,13 +547,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "1350a4fd94761bbb54df053da5c5c628c1d2ebf5",
-            "sha256": "sha256-jntwMVmWVzGCnqulf6414E8ERXr11bPqIgsfuKuiDh8=",
+            "rev": "7c38d08310ffafe8d408942cc3d1bd6719e7a9d1",
+            "sha256": "sha256-A8FY9AKMjfZTivr72e+/YwQoyze3ORuH5Hjyo/mjpw0=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/rime/rime-cantonese.git"
         },
-        "version": "1350a4fd94761bbb54df053da5c5c628c1d2ebf5"
+        "version": "7c38d08310ffafe8d408942cc3d1bd6719e7a9d1"
     },
     "rime-double-pinyin": {
         "cargoLock": null,
@@ -577,7 +577,7 @@
     },
     "rime-emoji": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-28",
         "extract": null,
         "name": "rime-emoji",
         "passthru": null,
@@ -587,13 +587,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "afd6d297cd2c75feb5c389d79ea9768a2b22295b",
-            "sha256": "sha256-/ke96ClHLcEg8O1Lu8d25f69X1OOHwCbXaGlnkstR2A=",
+            "rev": "d28d43d5d3b9453de825836be2e050016c43f511",
+            "sha256": "sha256-I+0uEsstdYRZ3Ip0QHUw2kYS/molXVvYw5UTHslnavo=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/rime/rime-emoji.git"
         },
-        "version": "afd6d297cd2c75feb5c389d79ea9768a2b22295b"
+        "version": "d28d43d5d3b9453de825836be2e050016c43f511"
     },
     "rime-essay": {
         "cargoLock": null,
@@ -909,7 +909,7 @@
     },
     "v86": {
         "cargoLock": null,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "extract": null,
         "name": "v86",
         "passthru": null,
@@ -919,13 +919,13 @@
             "fetchSubmodules": true,
             "leaveDotGit": false,
             "name": null,
-            "rev": "012aa3fb43573677d11b8a02fa5c6087bf15a5e2",
-            "sha256": "sha256-h7rPsw6/iDEp6HlChSqoyQFBwcWN94h6fHe48KFVlTw=",
+            "rev": "e1cf811069241bc59acbefbe6888cb8e72b89992",
+            "sha256": "sha256-lEOD82LxpvJGw002+/2WYkY1VpQ11UDzubUldg1F+Q0=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/copy/v86.git"
         },
-        "version": "012aa3fb43573677d11b8a02fa5c6087bf15a5e2"
+        "version": "e1cf811069241bc59acbefbe6888cb8e72b89992"
     },
     "vlmcsd": {
         "cargoLock": null,
