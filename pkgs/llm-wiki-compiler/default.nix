@@ -8,16 +8,16 @@
 
 buildNpmPackage rec {
   pname = "llm-wiki-compiler";
-  version = "1.7.0";
+  version = "1.8.0";
 
   src = fetchFromGitHub {
     owner = "atomicstrata";
     repo = "llm-wiki-compiler";
     rev = "v${version}";
-    hash = "sha256-eqOze52OJG+TiyXL4tropaw6w5IQ+vHgX6Htl8aZxvo=";
+    hash = "sha256-PxDfWLlp9VsdhvEVdlX7Jpglze1MvTuo/fhPxww2haA=";
   };
 
-  npmDepsHash = "sha256-jrqIt4o7KJoHfcU2RztMwAn4+cylzgkm33MZwKfIc2c=";
+  npmDepsHash = "sha256-CP9GxOiXRZhi9nwfZUGxBoWRU5qUcsZTtPMW1tR40yI=";
 
   postPatch = ''
     cp ${./package-lock.json} package-lock.json
